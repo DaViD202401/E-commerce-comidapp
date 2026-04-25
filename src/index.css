@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  --yellow: #FFD600;
+  --orange: #FF6B00;
+  --red: #FF2D55;
+  --green: #00C853;
+  --blue: #2979FF;
+  --purple: #AA00FF;
+  --pink: #FF4081;
+  --white: #FFFDF0;
+  --black: #1A1A1A;
+  --card-radius: 20px;
+  --shadow: 4px 4px 0px var(--black);
+  --shadow-lg: 6px 6px 0px var(--black);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--white);
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(255,214,0,0.15) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(255,107,0,0.12) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(41,121,255,0.08) 0%, transparent 60%);
+  color: var(--black);
+  min-height: 100vh;
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Fredoka One', cursive;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--yellow); }
+::-webkit-scrollbar-thumb { background: var(--black); border-radius: 4px; }
+
+/* ── Animations ── */
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(2deg); }
+}
+@keyframes bounce-in {
+  0% { transform: scale(0.7); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes slide-down {
+  from { transform: translateY(-100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}

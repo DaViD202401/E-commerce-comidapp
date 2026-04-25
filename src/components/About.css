@@ -1,0 +1,82 @@
+.about {
+  padding: 4rem 1.5rem;
+  background: var(--black);
+  margin-top: 4rem;
+}
+
+.about-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--white);
+}
+
+.about-tag {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--black);
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  border: 2px solid rgba(255,255,255,0.2);
+  margin-bottom: 1rem;
+}
+
+.about-header h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+  color: var(--yellow);
+}
+
+.about-header p {
+  color: #ccc;
+  font-size: 1.05rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: rgba(255,255,255,0.07);
+  border: 2px solid rgba(255,255,255,0.12);
+  border-radius: 18px;
+  padding: 1.5rem 1.2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  animation: bounce-in 0.5s ease both;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.feature-card:hover {
+  background: rgba(255,214,0,0.12);
+  transform: translateY(-4px);
+}
+
+.feature-emoji { font-size: 2.5rem; }
+
+.feature-card h4 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.1rem;
+  color: var(--yellow);
+}
+
+.feature-card p {
+  font-size: 0.88rem;
+  color: #bbb;
+  line-height: 1.5;
+}

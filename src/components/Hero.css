@@ -1,0 +1,191 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 2rem 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-bg-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.18;
+}
+
+.s1 {
+  width: 400px; height: 400px;
+  background: var(--yellow);
+  top: -100px; right: -80px;
+}
+.s2 {
+  width: 250px; height: 250px;
+  background: var(--orange);
+  bottom: -60px; left: 10%;
+}
+.s3 {
+  width: 180px; height: 180px;
+  background: var(--pink);
+  top: 40px; left: 45%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  background: var(--yellow);
+  border: 2px solid var(--black);
+  border-radius: 50px;
+  padding: 0.35rem 1rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+  width: fit-content;
+  animation: wiggle 3s ease-in-out infinite;
+  box-shadow: var(--shadow);
+}
+
+.hero-title {
+  font-family: 'Fredoka One', cursive;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  color: var(--black);
+}
+
+.hero-highlight {
+  background: var(--orange);
+  color: var(--white);
+  padding: 0 0.3em;
+  border-radius: 8px;
+  display: inline-block;
+  transform: rotate(-1deg);
+}
+
+.hero-sub {
+  font-size: 1.1rem;
+  color: #444;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.hero-cta {
+  background: var(--black);
+  color: var(--yellow);
+  border: 3px solid var(--black);
+  border-radius: 50px;
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.2rem;
+  padding: 0.7rem 2rem;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+}
+
+.hero-cta:hover {
+  background: var(--orange);
+  color: var(--white);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat strong {
+  font-family: 'Fredoka One', cursive;
+  font-size: 1.4rem;
+  color: var(--orange);
+}
+
+.stat span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-divider {
+  width: 2px;
+  height: 32px;
+  background: rgba(0,0,0,0.15);
+  border-radius: 2px;
+}
+
+/* ── Floating emojis ── */
+.hero-visual {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.emoji-cloud {
+  position: relative;
+  width: 320px;
+  height: 320px;
+}
+
+.float-emoji {
+  position: absolute;
+  font-size: 3rem;
+  filter: drop-shadow(2px 4px 8px rgba(0,0,0,0.15));
+  animation: float 3s ease-in-out infinite;
+}
+
+.fe-0 { top: 0; left: 50%; animation-delay: 0s; font-size: 3.5rem; }
+.fe-1 { top: 20%; left: 10%; animation-delay: 0.3s; }
+.fe-2 { top: 20%; right: 10%; animation-delay: 0.6s; }
+.fe-3 { top: 45%; left: 5%; animation-delay: 0.9s; font-size: 2.5rem; }
+.fe-4 { top: 45%; right: 5%; animation-delay: 1.2s; font-size: 3.5rem; }
+.fe-5 { bottom: 20%; left: 18%; animation-delay: 1.5s; }
+.fe-6 { bottom: 20%; right: 18%; animation-delay: 1.8s; }
+.fe-7 { bottom: 0; left: 45%; animation-delay: 2.1s; font-size: 2.5rem; }
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 3rem 1.2rem 2rem;
+    text-align: center;
+  }
+
+  .hero-tag { margin: 0 auto; }
+  .hero-sub { max-width: 100%; }
+  .hero-actions { justify-content: center; }
+  .hero-visual { display: none; }
+}
